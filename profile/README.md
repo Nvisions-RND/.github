@@ -30,4 +30,4 @@ The engineering team of **Nvisions**, the Korean operator of Dialogue in the Dar
 
 ## 연락
 
-웹 [nvisions.co.kr](https://nvisions.co.kr) · 어둠속의대화 [dialogueinthedark.kr](https://dialogueinthedark.kr) · 메일 wonseok.choi@nvisions.co.kr
+웹 [nvisions.co.kr](https://nvisions.co.kr) · 어둠속의대화 [dialogueinthedark.co.kr](https://www.dialogueinthedark.co.kr) · 메일 wonseok.choi@nvisions.co.kr
